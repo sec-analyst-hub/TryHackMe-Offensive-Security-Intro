@@ -16,25 +16,24 @@ This repository contains the walkthrough and technical documentation for the **O
 * **Execution:** Ran directory brute-forcing using `dirb`:
 ```bash
 dirb [http://fakebank.thm](http://fakebank.thm)```
-  Results / Endpoints Identified:
+### Results / Endpoints Identified:
 
 http://fakebank.thm/bank-transfer (Status: 200 OK) — Hidden Admin Panel
 
 http://fakebank.thm/images (Status: 301 Redirect)
 
-###Task 4: Exploit & Account Manipulation
-Objective: Access the hidden /bank-transfer admin page to perform an unauthorized funds transfer.
+### Task 4: Exploit & Account Manipulation
+* Objective: Access the hidden /bank-transfer admin page to perform an unauthorized funds transfer.
 
-Execution:
+*Execution:
 
 Navigated to http://fakebank.thm/bank-transfer.
 
 Selected target account 8881 and deposited $2,000.
 
-Result / Flag Obtained: Account balance turned positive, triggering the flag:
-BANK-HACKED
+Result / Flag Obtained: Account balance turned positive, triggering the flag: BANK-HACKED
 
-##🛡️ Security Mitigations
-Security through Obscurity Failure: Relying on unlinked/hidden URLs for protection is ineffective against enumeration tools like dirb.
+### 🛡️ Security Mitigations
+* Security through Obscurity Failure: Relying on unlinked/hidden URLs for protection is ineffective against enumeration tools like dirb.
 
-Remediation: Enforce robust Authentication and Role-Based Access Control (RBAC) across all administrative endpoints.
+* Remediation: Enforce robust Authentication and Role-Based Access Control (RBAC) across all administrative endpoints.
